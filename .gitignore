@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# PyAudio cache
+*.wav
+*.mp3
+
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# API keys/credentials
+.env
+secrets.py
