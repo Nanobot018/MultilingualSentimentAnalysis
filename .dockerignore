@@ -1,0 +1,75 @@
+# Git and Python
+.git
+.gitignore
+README.md
+Dockerfile
+docker-compose.yml
+docker-compose.*.yml
+.env*
+.env.example
+.env.production
+
+# Python cache and virtual environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Client directory (built separately)
+client/
+node_modules/
+
+# Audio files (if any)
+*.wav
+*.mp3
+*.webm
+*.m4a
+
+# Temporary files
+*.tmp
+*.temp
